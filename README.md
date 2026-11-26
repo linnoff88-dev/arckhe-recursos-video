@@ -1,4 +1,4 @@
-﻿# ðŸŽ¬ Recursos de VÃ­deo â€” ecossistema INEMA
+ï»¿# ê°Å¸Å½Â¬ Recursos de VêÂ­deo ê¢â¬â ecossistema INEMA
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,22 +6,22 @@
 </div>
 
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-CatÃ¡logo-guia de todos os projetos do ecossistema INEMA que **geram ou processam vÃ­deo**,
+CatêÂ¡logo-guia de todos os projetos do ecossistema INEMA que **geram ou processam vêÂ­deo**,
 organizado por categoria, com o que cada um faz, como rodar e o link do repo.
 
-PÃ¡gina Ãºnica self-contained (`index.html`, padrÃ£o INEMA dark/Ã¢mbar) â€” abre em `file://`
+PêÂ¡gina êÂºnica self-contained (`index.html`, padrêÂ£o INEMA dark/êÂ¢mbar) ê¢â¬â abre em `file://`
 ou publica direto no GitHub Pages.
 
 ## Categorias
 
-- **A Â· Render determinÃ­stico** â€” pixflow, inemaref, HyperFrames, Remotion, mcp-video
-- **B Â· GeraÃ§Ã£o por IA** â€” VideosDGX2 (Wan 2.2), HuMo, skyreelsv3, Open-Generative-AI, seedance2
-- **C Â· DireÃ§Ã£o, plano & prompt** â€” mdd, diretor-animacao, video-plan-editor, promptprof, fontefilm
-- **D Â· Orquestradores ponta-a-ponta** â€” skill-videoprodutor, video-explicativo, video-demonstrativo, videos-cursos-inema, mkivideos, timesmkt3
-- **E Â· Suporte (voz & imagem)** â€” inemavox, inemavox2, chatterbox, inemaimg, Kokoro
-- **F Â· Dublagem & pÃ³s** â€” dublar5, video-use, upscayl
+- **A êÂ· Render determinêÂ­stico** ê¢â¬â pixflow, inemaref, HyperFrames, Remotion, mcp-video
+- **B êÂ· GeraêÂ§êÂ£o por IA** ê¢â¬â VideosDGX2 (Wan 2.2), HuMo, skyreelsv3, Open-Generative-AI, seedance2
+- **C êÂ· DireêÂ§êÂ£o, plano & prompt** ê¢â¬â mdd, diretor-animacao, video-plan-editor, promptprof, fontefilm
+- **D êÂ· Orquestradores ponta-a-ponta** ê¢â¬â skill-videoprodutor, video-explicativo, video-demonstrativo, videos-cursos-inema, mkivideos, timesmkt3
+- **E êÂ· Suporte (voz & imagem)** ê¢â¬â inemavox, inemavox2, chatterbox, inemaimg, Kokoro
+- **F êÂ· Dublagem & pêÂ³s** ê¢â¬â dublar5, video-use, upscayl
 
 ## Ver
 
