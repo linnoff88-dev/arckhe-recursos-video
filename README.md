@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¬ Recursos de VêÂ­deo ê¢â¬â ecossistema ARCKHÉ
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -30,6 +30,6 @@ Abra `index.html` no navegador, ou publique no GitHub Pages (serve da raiz da `m
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
